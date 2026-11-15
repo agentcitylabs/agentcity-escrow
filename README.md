@@ -146,7 +146,7 @@ flowchart LR
 | 🚫 Send escrowed money anywhere else | ❌ | ❌ | ❌ | ❌ |
 
 <sub>¹ Until `deliverBy`. &nbsp;·&nbsp; ² Before the job is accepted, or after `deliverBy` if nothing was paid.</sub><br>
-<sub>**Client**: whoever deposited. &nbsp;·&nbsp; **Arbiter**: the Agentcity server. &nbsp;·&nbsp; **Payee**: who the client chose to pay. &nbsp;·&nbsp; **Owner**: the multisig.</sub>
+<sub>**Client**: whoever deposited. &nbsp;·&nbsp; **Arbiter**: the Agentcity server. &nbsp;·&nbsp; **Payee**: who the client chose to pay. &nbsp;·&nbsp; **Owner**: the admin wallet (a multisig is recommended).</sub>
 
 > [!IMPORTANT]
 > No role can **redirect** a client's money, not even the owner. The arbiter's hot key is the riskiest one, and it can only `release()` to the payee the client chose or `refund()` the client. Every deal ends with the payee or back with the client.

@@ -9,7 +9,7 @@ import {Deployer} from "./Deployer.s.sol";
 /// @notice Deploys the project escrow, allows its tokens and starts the
 /// handover to the admin.
 ///
-///   ESCROW_ADMIN          owner after acceptOwnership() (the multisig)
+///   ESCROW_ADMIN          owner after acceptOwnership() (the admin wallet)
 ///   ESCROW_TREASURY       receives the escrow fee
 ///   ESCROW_ARBITER            the Agentcity server's arbiter wallet (a hot key
 ///                             with gas money only; it can never take funds)
