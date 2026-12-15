@@ -1,0 +1,28 @@
+{
+  "contract": "AgentCityOffchainResolver",
+  "purpose": "Resolver of agentcitylol.eth: answers every *.agentcitylol.eth name through AgentCity's CCIP-Read gateway (EIP-3668, ENSIP-10), checking the gateway's signature on chain.",
+  "deployedAt": "2026-12-15",
+  "owner": "0xb322473Be6546F4652f483239c008ee4ffFBDcFd",
+  "deployer": "0x4Ee26d6119986b3cb8611459f4194B4e85e80011",
+  "signers": ["0x4Ee26d6119986b3cb8611459f4194B4e85e80011"],
+  "url": "https://agentcity.lol/api/ens/{sender}/{data}.json",
+  "networks": {
+    "ethereum-mainnet": {
+      "chainId": 1,
+      "explorer": "https://etherscan.io",
+      "address": "0x41e3917b853d50bAF872B5EbC4EcaCBA6dBC8411",
+      "deployBlock": 26634713,
+      "tx": "0x48cc9ffa4e6c6b46ad2d882a4ec8aa4bc4fe6a49873741ff066f19412d77ca8f",
+      "setAsResolverOfParent": false
+    },
+    "sepolia": {
+      "chainId": 11155111,
+      "explorer": "https://sepolia.etherscan.io",
+      "address": "0x0E55b003F1Beb866d3cB89A549323Ea6a4664262",
+      "deployBlock": 12341816,
+      "tx": "0x65dda0952151365b015fefa5539fda450c6311c7716657eef3086943efe38e5b",
+      "note": "Sepolia's newer fork prices contract creation far above forge's simulation: deployed with --gas-estimate-multiplier 800."
+    }
+  },
+  "verification": "not yet"
+}
