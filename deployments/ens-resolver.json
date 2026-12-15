@@ -13,7 +13,8 @@
       "address": "0x41e3917b853d50bAF872B5EbC4EcaCBA6dBC8411",
       "deployBlock": 26634713,
       "tx": "0x48cc9ffa4e6c6b46ad2d882a4ec8aa4bc4fe6a49873741ff066f19412d77ca8f",
-      "setAsResolverOfParent": false
+      "setAsResolverOfParent": true,
+      "setAsResolverOn": "2026-12-15"
     },
     "sepolia": {
       "chainId": 11155111,
